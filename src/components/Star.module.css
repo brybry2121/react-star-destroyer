@@ -1,0 +1,22 @@
+.star {
+  font-size: 40px;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  color: #fff762;
+  border-radius: 50%;
+  box-shadow: 0 0 10px 2px #fff76250;
+  background: transparent;
+  outline: 2px solid transparent;
+  transition: transform 0.2s, outline 0.2s, box-shadow 0.2s;
+}
+
+.star:focus {
+  outline: 2px solid #fff762;
+  box-shadow: 0 0 18px 8px #fff762;
+  transform: scale(1.13);
+}
